@@ -1,0 +1,24 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Fare,Embarked,Cabin
+1,1,1, John Smith ,male,22.0,1,0,72.5,S,
+2,0,3,ANNA johnson,female,,0,1,7.25,C,C85
+3,1,3, Robert Brown,male,24.0,0,0,8.05,S,
+4,1,2,Emily Davis,female,35.0,1,0,53.1,S,E46
+5,0,1, michael Clark,male,28.0,0,0,,Q,
+6,0,3,Sarah Wilson,female,,2,2,13.0,S,G6
+7,1,2,David Lee,male,40.0,0,0,26.55,,
+8,1,1,Emma Thomas,female,18.0,1,1,76.0,C,C123
+9,0,3,James Harris,male,30.0,0,0,9.5,S,
+10,1,2,Olivia Martin,female,25.0,0,0,11.5,Q,B58
+11,0,1,William White,male,,1,0,80.0,S,
+12,1,3,Sophia Hall,female,19.0,0,0,7.8,S,
+13,0,2,Daniel Young,male,33.0,0,1,21.0,C,D35
+14,1,1,Isabella King,female,45.0,1,0,90.0,S,
+15,0,3,Matthew Wright,male,29.0,0,0,10.5,Q,
+16,1,2,Mia Scott,female,21.0,0,0,15.0,S,F2
+17,0,1,Joseph Green,male,38.0,2,2,120.0,S,
+18,1,3,Charlotte Adams,female,,1,1,7.75,C,B30
+19,0,2,Ethan Baker,male,27.0,0,0,8.9,S,
+20,1,1,Amelia Nelson,female,23.0,0,0,65.0,S,A10
+1,1,1, John Smith ,male,22.0,1,0,72.5,S,
+2,0,3,ANNA johnson,female,,0,1,7.25,C,C85
+3,1,3, Robert Brown,male,24.0,0,0,8.05,S,
